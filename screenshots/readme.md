@@ -1,7 +1,8 @@
 ## Screenshots
 
-### Dashboard
-![NetScope Dashboard](dashboard.png)
+### Administration
+![NetScope Dashboard](administration.png)
+![NetScope Dashboard](administration_device_groups.png)
 
 ### Network Topology
 ![Network Topology](lldp_topology.png)
