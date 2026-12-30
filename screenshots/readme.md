@@ -1,10 +1,11 @@
 ## Screenshots
 
 ### Dashboard
-![NetScope Dashboard](screenshots/dashboard.png)
+![NetScope Dashboard](dashboard.png)
 
 ### Network Topology
-![Network Topology](screenshots/topology.png)
+![Network Topology](lldp_topology.png)
 
 ### Device Inspector
-![Device Inspector](screenshots/inspector.png)
+![Device Inspector](device_inspector.png)
+![Device Inspector](device_inspector_list.png)
